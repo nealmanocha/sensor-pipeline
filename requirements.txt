@@ -1,1 +1,4 @@
 confluent-kafka
+boto3
+pyarrow
+duckdb

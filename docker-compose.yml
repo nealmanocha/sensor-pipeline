@@ -4,3 +4,13 @@ services:
     container_name: kafka
     ports:
       - "9092:9092"
+
+  localstack:
+    # Pinned to a free Community release. Newer LocalStack images need
+    # an account and auth token; older tags still run without one.
+    image: localstack/localstack:4.12
+    container_name: localstack
+    ports:
+      - "4566:4566"
+    environment:
+      - SERVICES=s3
